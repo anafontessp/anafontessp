@@ -1,7 +1,7 @@
 ## Oie! Eu sou a Ana Fontes SP
 
 - 🔭 Em transição de carreira para a área de Tecnologia
-- 🌱 Estudando Java e Angular
+- 🌱 Estudando IA
 - 📫 Brasil - São Paulo - SP
 - 👩‍💻 Pronouns: ela/dela
 <div align="center">
